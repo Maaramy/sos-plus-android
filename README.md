@@ -121,6 +121,45 @@ Vérifier la signature d’un APK :
 apksigner verify --verbose app/build/outputs/apk/release/app-release.apk
 ```
 
+Clé de signature de production (à conserver pour toutes les mises à jour) :
+
+- **Alias** : `sosplus`
+- **Titulaire** : `CN=SOS Plus, OU=Mobile, O=SOS Plus, L=Tunis, C=TN`
+- **Algorithme** : RSA 2048 bits, SHA256withRSA
+- **Empreinte SHA-256 du certificat** :
+  `8A:A0:D6:63:AE:F1:73:19:29:77:DC:B1:B1:06:53:0A:65:3F:9B:D8:64:4A:8C:7F:E0:26:80:6F:39:95:81:A3`
+- **Empreinte SHA-1** :
+  `BA:46:C2:D0:D5:32:D4:3D:59:6A:15:97:F8:E6:3C:B8:17:86:9C:84`
+
+---
+
+## Automatisation GitHub Actions
+
+Le workflow `.github/workflows/android-release.yml` compile, signe, vérifie et
+publie l’APK et l’AAB à chaque `push` sur `main`, sur un tag `v*` ou via
+`workflow_dispatch`.
+
+Secrets à définir dans le dépôt (Settings → Secrets and variables → Actions) :
+
+| Secret | Contenu |
+| --- | --- |
+| `SOS_PLUS_KEYSTORE_BASE64` | Fichier `sosplus-release.jks` encodé en base64 (`base64 -w0`) |
+| `SOS_PLUS_KEYSTORE_PASSWORD` | Mot de passe du keystore |
+| `SOS_PLUS_KEY_PASSWORD` | Mot de passe de la clé |
+| `SOS_PLUS_KEY_ALIAS` | `sosplus` |
+
+Le workflow :
+
+1. restaure le keystore et écrit `keystore.properties` à partir des secrets ;
+2. compile `assembleRelease` et `bundleRelease` ;
+3. vérifie les signatures (`apksigner verify`, `jarsigner -verify`) ;
+4. contrôle que l’APK n’est pas une version debug ;
+5. archive les fichiers et leurs sommes SHA-256 (`sos-plus-release.apk`,
+   `sos-plus-release.aab`, `SHA256SUMS.txt`) ;
+6. publie une GitHub Release avec les deux fichiers téléchargeables.
+
+Les mots de passe et le keystore ne sont jamais dans le dépôt.
+
 ---
 
 ## Notifications Push (Firebase Cloud Messaging)
@@ -188,6 +227,8 @@ où la fonction correspondante est utilisée, ou depuis les paramètres.
 ## Structure du projet
 
 ```
+.github/workflows/
+└── android-release.yml            # compilation, signature, vérification, GitHub Release
 app/src/main/
 ├── AndroidManifest.xml
 ├── java/com/sosplus/app/
@@ -212,6 +253,17 @@ app/src/main/
 
 La page de départ est `MainActivity.START_URL` :
 `https://sosplus.freebuff.site/auth`.
+
+---
+
+## Releases officielles
+
+Les fichiers livrés sont générés dans `releases/` (hors dépôt) :
+
+- `releases/sos-plus-release.apk` — APK release signé, installation directe.
+- `releases/sos-plus-release.aab` — Android App Bundle signé pour Google Play.
+
+Chaque GitHub Release reprend ces deux fichiers sous les mêmes noms.
 
 ---
 
