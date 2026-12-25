@@ -158,7 +158,7 @@ non lu de la cloche) restent actives, ainsi que le canal Android.
   ouvrir le site, version de l’application.
 
 Les autorisations (localisation, caméra, notifications) sont demandées au moment
-nécessaire, ou depuis les paramètres.
+où la fonction correspondante est utilisée, ou depuis les paramètres.
 
 ---
 
@@ -193,7 +193,9 @@ app/src/main/
 ├── java/com/sosplus/app/
 │   ├── SplashActivity.kt          # splash natif animé
 │   ├── GuideActivity.kt           # guide utilisateur (services + étapes)
-│   ├── MainActivity.kt            # WebView, réseau, permissions, téléchargements, menu
+│   ├── MainActivity.kt            # WebView, réseau, permissions, caméra, menu
+│   ├── WebDownloads.kt            # téléchargements PDF et fichiers (DownloadManager, blob)
+│   ├── WebScripts.kt              # scripts injectés (thème, notifications, erreurs)
 │   ├── SettingsActivity.kt        # paramètres de l’application
 │   ├── WebAppBridge.kt            # pont JavaScript → Android
 │   ├── SosApplication.kt          # canaux de notification, Push
