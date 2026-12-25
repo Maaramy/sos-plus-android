@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SOS Plus</string>
+
+    <!-- Splash -->
+    <string name="splash_tagline">Assistance routière 24h/24</string>
+    <string name="splash_footer">Dépannage · Remorquage · Batterie · Pneus</string>
+
+    <!-- Guide -->
+    <string name="guide_tagline">Votre assistance routière, 24h/24 et partout en Tunisie.</string>
+    <string name="guide_chip_1">24h/24</string>
+    <string name="guide_chip_2">7j/7</string>
+    <string name="guide_chip_3">Toute la Tunisie</string>
+    <string name="guide_services_title">Nos services</string>
+    <string name="guide_services_subtitle">Un seul geste pour toute urgence sur la route.</string>
+    <string name="service_breakdown_title">Dépannage</string>
+    <string name="service_breakdown_desc">Panne moteur ou mécanique</string>
+    <string name="service_towing_title">Remorquage</string>
+    <string name="service_towing_desc">Véhicule immobilisé transporté</string>
+    <string name="service_battery_title">Batterie</string>
+    <string name="service_battery_desc">Démarrage ou remplacement</string>
+    <string name="service_tires_title">Pneus</string>
+    <string name="service_tires_desc">Crevaison et changement de roue</string>
+    <string name="service_assistance_title">Assistance routière</string>
+    <string name="service_assistance_desc">Accident, carburant, autres urgences</string>
+    <string name="guide_steps_title">Comment ça marche</string>
+    <string name="guide_steps_subtitle">Trois étapes simples, du premier appel à la fin de l’intervention.</string>
+    <string name="step1_title">Décrivez votre panne</string>
+    <string name="step1_text">Choisissez le service, indiquez votre position et envoyez votre demande en quelques secondes.</string>
+    <string name="step2_title">Un dépanneur arrive</string>
+    <string name="step2_text">Un professionnel proche de vous accepte la demande et prend la route.</string>
+    <string name="step3_title">Suivez en direct</string>
+    <string name="step3_text">Suivez le trajet, l’heure d’arrivée et le prix jusqu’à la fin de l’intervention.</string>
+    <string name="cd_illus_request">Conducteur demandant une assistance depuis son téléphone</string>
+    <string name="cd_illus_mechanic">Dépanneuse arrivant pour aider un véhicule en panne</string>
+    <string name="cd_illus_tracking">Suivi en direct de l’intervention sur une carte</string>
+    <string name="guide_btn_start">Commencer</string>
+    <string name="guide_hint">Astuce : maintenez trois doigts sur l’écran, ou appuyez longuement sur l’icône SOS Plus, pour rouvrir ce guide et les paramètres.</string>
+
+    <!-- Connexion et erreurs -->
+    <string name="offline_title">Connexion Internet perdue</string>
+    <string name="offline_message">Vérifiez votre connexion Wi-Fi ou vos données mobiles.</string>
+    <string name="offline_hint">La page se rechargera automatiquement dès que la connexion revient.</string>
+    <string name="offline_retry">Réessayer</string>
+    <string name="offline_still">Toujours hors ligne. Vérifiez votre Wi-Fi ou vos données mobiles.</string>
+    <string name="error_title">Chargement impossible</string>
+    <string name="error_message">La page n’a pas pu être chargée. Vérifiez votre connexion puis réessayez.</string>
+    <string name="error_service_title">Service momentanément indisponible</string>
+    <string name="error_service_message">Le service SOS Plus ne répond pas pour le moment. Réessayez dans un instant.</string>
+    <string name="error_ssl_title">Connexion sécurisée impossible</string>
+    <string name="error_ssl_message">Impossible d’établir une connexion sécurisée. Vérifiez votre connexion puis réessayez.</string>
+
+    <!-- Menu de l'application -->
+    <string name="menu_subtitle">Menu de l’application</string>
+    <string name="menu_guide">Revoir le guide utilisateur</string>
+    <string name="menu_settings">Paramètres</string>
+    <string name="menu_reload">Recharger la page</string>
+    <string name="menu_hint">Astuce : maintenez trois doigts sur l’écran pour ouvrir ce menu.</string>
+
+    <!-- Téléchargements, fichiers, liens -->
+    <string name="chooser_title">Choisir une image ou un fichier</string>
+    <string name="no_app_found">Aucune application compatible n’est installée pour cette action.</string>
+    <string name="download_started">Téléchargement en cours…</string>
+    <string name="download_in_progress">Téléchargement en cours</string>
+    <string name="download_failed">Téléchargement impossible. Réessayez.</string>
+    <string name="download_saved">Fichier enregistré dans Téléchargements : %1$s</string>
+    <string name="download_done_title">Téléchargement terminé</string>
+    <string name="download_done_text">Touchez pour ouvrir %1$s</string>
+
+    <!-- Notifications -->
+    <string name="channel_alerts_name">Alertes SOS Plus</string>
+    <string name="channel_alerts_desc">Nouvelles demandes, interventions et messages importants.</string>
+    <string name="channel_downloads_name">Téléchargements</string>
+    <string name="channel_downloads_desc">Fichiers et PDF enregistrés depuis l’application.</string>
+    <string name="notification_unread_one">Vous avez une nouvelle notification.</string>
+    <string name="notification_unread_many">Vous avez %1$d nouvelles notifications.</string>
+
+    <!-- Localisation -->
+    <string name="geo_denied">Localisation refusée. Autorisez-la dans les paramètres pour utiliser la carte.</string>
+    <string name="snackbar_settings">Paramètres</string>
+
+    <!-- Paramètres -->
+    <string name="settings_title">Paramètres</string>
+    <string name="settings_section_guide">GUIDE</string>
+    <string name="settings_section_permissions">AUTORISATIONS</string>
+    <string name="settings_section_app">APPLICATION</string>
+    <string name="settings_section_about">À PROPOS</string>
+    <string name="settings_guide_title">Revoir le guide utilisateur</string>
+    <string name="settings_guide_subtitle">Découvrez les services SOS Plus et leur fonctionnement</string>
+    <string name="settings_location_title">Localisation GPS</string>
+    <string name="settings_location_subtitle">Pour trouver les dépanneurs proches et suivre l’intervention</string>
+    <string name="settings_location_granted">Autorisée</string>
+    <string name="settings_location_denied">Non autorisée</string>
+    <string name="settings_location_action_allow">Autoriser</string>
+    <string name="settings_location_action_manage">Gérer</string>
+    <string name="settings_notifications_title">Notifications</string>
+    <string name="settings_notifications_subtitle">Alertes de vos interventions et demandes</string>
+    <string name="settings_notifications_denied">Autorisez les notifications dans les paramètres Android.</string>
+    <string name="settings_site_title">Ouvrir le site SOS Plus</string>
+    <string name="settings_site_subtitle">sosplus.freebuff.site</string>
+    <string name="settings_permissions_title">Autorisations Android</string>
+    <string name="settings_permissions_subtitle">Gérer la localisation, la caméra et les notifications</string>
+    <string name="settings_cache_title">Vider le cache de navigation</string>
+    <string name="settings_cache_subtitle">La session reste conservée</string>
+    <string name="settings_cache_pending">Le cache sera vidé au retour dans l’application.</string>
+    <string name="settings_cache_cleared">Cache vidé. Votre session est conservée.</string>
+    <string name="settings_about_title">SOS Plus</string>
+    <string name="settings_about_subtitle">Version %1$s — Assistance routière 24h/24 en Tunisie</string>
+
+    <!-- Raccourcis (appui long sur l'icône) -->
+    <string name="shortcut_settings_short">Paramètres</string>
+    <string name="shortcut_settings_long">Ouvrir les paramètres de SOS Plus</string>
+    <string name="shortcut_guide_short">Revoir le guide</string>
+    <string name="shortcut_guide_long">Revoir le guide utilisateur SOS Plus</string>
+</resources>

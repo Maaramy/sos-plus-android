@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_book_open"
+        android:shortcutId="guide"
+        android:shortcutLongLabel="@string/shortcut_guide_long"
+        android:shortcutShortLabel="@string/shortcut_guide_short">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="sosplus://guide"
+            android:targetClass="com.sosplus.app.SplashActivity"
+            android:targetPackage="com.sosplus.app" />
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_settings"
+        android:shortcutId="settings"
+        android:shortcutLongLabel="@string/shortcut_settings_long"
+        android:shortcutShortLabel="@string/shortcut_settings_short">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="sosplus://settings"
+            android:targetClass="com.sosplus.app.SplashActivity"
+            android:targetPackage="com.sosplus.app" />
+    </shortcut>
+</shortcuts>
