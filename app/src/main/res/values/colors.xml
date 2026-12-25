@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_blue">#315FAD</color>
+    <color name="brand_blue_dark">#24488A</color>
+    <color name="brand_blue_light">#A8C7FA</color>
+    <color name="brand_container">#D7E3FF</color>
+    <color name="brand_container_soft">#EEF3FF</color>
+    <color name="brand_container_mid">#E3ECFF</color>
+    <color name="ink">#101318</color>
+    <color name="ink_soft">#1F2937</color>
+    <color name="muted">#5B6475</color>
+    <color name="page">#FFFFFF</color>
+    <color name="page_soft">#F7F8FC</color>
+    <color name="card_soft">#F4F7FE</color>
+    <color name="line">#E3E8F2</color>
+    <color name="success">#287D48</color>
+    <color name="warning">#FF9244</color>
+    <color name="web_dark">#101318</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+</resources>

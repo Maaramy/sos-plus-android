@@ -47,7 +47,9 @@ l’authentification, les rôles et les fonctionnalités existants sont conserv�
 - **JDK 17** + **Android SDK** (Platform 35, Build-Tools 35.0.0), avec la variable
   `ANDROID_HOME` définie (ou `sdk.dir` dans `local.properties`).
 
-Le wrapper Gradle (`gradlew`) télécharge Gradle 8.7 automatiquement.
+Le projet utilise Gradle 8.7 et le Android Gradle Plugin 8.5.2. Android Studio
+télécharge Gradle automatiquement. En ligne de commande, installer Gradle 8.7
+(ou lancer `gradle wrapper --gradle-version 8.7` pour générer le wrapper).
 
 ---
 
@@ -57,16 +59,17 @@ Depuis le dossier du projet :
 
 ```bash
 # APK de test
-./gradlew assembleDebug
+gradle assembleDebug
 
 # APK de production signé
-./gradlew assembleRelease
+gradle assembleRelease
 
 # AAB de production signé (Google Play)
-./gradlew bundleRelease
+gradle bundleRelease
 ```
 
-Sous Windows, remplacer `./gradlew` par `gradlew.bat`.
+Avec le wrapper généré (`gradle wrapper --gradle-version 8.7`), remplacer
+`gradle` par `./gradlew` (`gradlew.bat` sous Windows).
 
 Fichiers produits :
 
@@ -105,7 +108,8 @@ Le keystore et les mots de passe **ne sont pas dans le dépôt** (voir `.gitigno
    keyPassword=MOT_DE_PASSE
    ```
 
-3. Lancer `./gradlew assembleRelease bundleRelease`.
+3. Lancer `gradle assembleRelease bundleRelease` (ou `./gradlew ...` si le wrapper
+   est généré).
 
 Sans `keystore.properties`, la version release n’est pas signée. Conserver le
 keystore et les mots de passe en lieu sûr : la même clé est obligatoire pour
