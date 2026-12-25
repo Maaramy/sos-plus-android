@@ -1,0 +1,20 @@
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+captures/
+
+# Secrets and signing material (never commit)
+keystore.properties
+keystore/
+*.jks
+*.keystore
+google-services.json
+
+# Build outputs
+releases/
+*.apk
+*.aab
